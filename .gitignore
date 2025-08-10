@@ -1,0 +1,46 @@
+# 模型文件 (太大，不适合直接上传到GitHub)
+*.pth
+*.pt
+*.ckpt
+*.h5
+
+# 数据集文件
+data/
+*.tar.gz
+*.zip
+
+# Python缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 分布式训练
+.nccl*
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# 环境变量
+.env
+.venv
+env/
+venv/
+
+# IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志文件
+*.log
+logs/
+
+# 临时文件
+tmp/
+temp/
